@@ -1,79 +1,47 @@
-<h1 text-aling="center">Yogesh Yadav</h1>
-
-
+<div align="center">
+  <h1>Hi 👋, I'm Yogesh Yadav</h1>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=B.Tech+CSE+Student+%40+IIST+Indore;MERN+Stack+%26+Java+Developer;Open+Source+Contributor+%7C+SSoC+2026;Building+Scalable+Full-Stack+Web+Apps" alt="Typing SVG" />
+</div>
 
 <p align="center">
-  <img src="images/iist-scaled.jpeg" width="225" Height="65">
-  <img src="images/logo.jpeg.png" width="500" Height="65">
+  <img src="images/iist-scaled.jpeg" width="210" height="65" alt="IIST Logo" />
+  &nbsp;&nbsp;
+  <img src="images/logo.jpeg.png" width="460" height="65" alt="Banner Logo" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=30&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Yogesh+Yadav;B.Tech+CSE+Student;MERN+Stack+Developer;Open+Source+Contributor+SSoC2026" />
+  <a href="https://github.com/Yogesh98732">
+    <img src="https://img.shields.io/badge/GitHub-Yogesh98732-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/your-linkedin-handle">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
+---
 
+### 👨‍💻 About Me
 
-<h3>I Am BTech CSE Student Studying in Indore Institute Of Science & Technology (Affiliated with Rajv Gandhi Proudyogiki Vishwavidhyalaya) Having (NBA Accredidation & NAAC A+ grade ) in rau-indore region . </h3>
+- 🎓 Pursuing **B.Tech in Computer Science & Engineering** at **Indore Institute of Science & Technology (IIST)**, Rau-Indore *(Affiliated with Rajiv Gandhi Proudyogiki Vishwavidyalaya — RGPV | NBA Accredited & NAAC A+ Grade)*.
+- 🌟 **Open Source Contributor** at **Social Summer of Code (SSoC 2026)**.
+- 💻 **MERN Stack & Java Developer** with **2+ years** of hands-on coding experience built through self-study, real-world builds, and technical workshops.
+- ⚙️ Currently focused on **Full-Stack Web Architecture** — designing smooth database-to-backend data flows, RESTful APIs, and responsive frontend interfaces that solve complex user workflows.
 
+---
 
+### 🛠️ Tech Stack & Tools
 
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,mysql,git,github,mongodb,express,react,nodejs" />
+**Languages & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c,python,js,mysql,mongodb" alt="Languages and Databases" />
 </p>
 
+- **Core Programming:** Java (JDK 26), C++ (OOPs), C, Python, JavaScript (ES6+)
+- **Databases:** MongoDB, MySQL / SQL
 
-
-
-
-I am MERN Framework developer with great hands on java (JDK 26 Latest) programming language having 2 years experience which i build from self study & college workshops . 
-I have also hands on below languages : 
-1. C Language
-2. C++ Language (Oops Parts)
-3. SQL Data Base
-4. Pyhton version 3.17.0
-
-
-
-<h2 align="center">📈 Contribution Graph</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yogesh98732" />
-</p>
-
-
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yogesh98732" />
-</p>
-
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,github,git,postman,linux" />
-</p>
-
-
-
-
-
-
-
-<h2 align="center">🐍 Contribution Snake Chart</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Yogesh98732/Yogesh98732/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</p>
-
-
-
-
-
-Currenlty i am working on Web Dev Scenarios . Where i learn about flow of databse in backend & how's our frontend part helps to rectify & solving complex evnets with users . 
-working with these frame works 
-1. Node.js (Local Server Support)
-2. React.js / Angular.js
-3. MongoDB (Data Management)
-4. Express.js
-5. Rest APIs ( For Transferring data from server to frontend)
+**Frameworks, Libraries & Developer Tools**
+<p>
+  <img src="
